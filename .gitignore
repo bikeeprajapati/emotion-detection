@@ -1,0 +1,82 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.pyre/
+
+# ML Model Weights & Checkpoints (never commit large files!)
+*.onnx
+*.pth
+*.pt
+*.h5
+*.tflite
+*.pb
+*.pkl
+*.pickle
+weights/
+models/
+checkpoints/
+runs/
+wandb/
+mlruns/
+*.bin
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*~
+.project
+.classpath
+.settings/
+*.tmproj
+
+# OS Garbage
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+.docker/
+docker-compose.override.yml
+Dockerfile.*.local
+
+# Local configs & secrets
+.env
+.env.local
+config.local.py
+*.db
+*.sqlite3
+
+# Build / Dist
+build/
+dist/
+*.egg-info/
+*.egg
+
+# End of file
